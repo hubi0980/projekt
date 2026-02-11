@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odkrywaj | Wanderlust Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Wanderlust</div>
+            <ul>
+                <li><a href="index.html">Start</a></li>
+                <li><a href="destinations.html">Odkrywaj</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section style="padding: 2rem 5%;">
+            <h2 style="text-align: center;">Najpopularniejsze kierunki</h2>
+            <p style="text-align: center;">Zobacz, gdzie nasi podróżnicy bywają najczęściej.</p>
+            
+            <div class="grid-container"></div>
+            <div id="modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:1000; justify-content:center; align-items:center;">
+    <div id="modal-content" style="background:white; padding:30px; border-radius:15px; max-width:500px; width:90%; text-align:center; position:relative;">
+        <span style="position:absolute; top:10px; right:20px; font-size:30px; cursor:pointer;">&times;</span>
+        <div id="modal-body"></div>
+    </div>
+</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wanderlust Explorer.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
